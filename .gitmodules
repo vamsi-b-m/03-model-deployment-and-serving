@@ -1,3 +1,4 @@
 [submodule "01-virtual-machines/Intent-classifier-model"]
 	path = 01-virtual-machines/Intent-classifier-model
 	url = https://github.com/iam-veeramalla/Intent-classifier-model.git
+	branch = virtual-machines
